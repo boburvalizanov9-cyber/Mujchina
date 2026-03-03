@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    height: 100px;
+    margin: 0px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: none;
+}
+
+header {
+    background-color: black;
+    padding: 0;
+}
+
+select {
+    border: none;
+    color: white;
+    background-color: black;
+}
+
+option {
+    color: black;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    height: 50px;
+}
+
+.press {
+    display: flex;
+    align-items: center;
+
+}
+main{
+background-image: url(/lev-esli-i-sosal-8.jpg);
+height: 100vh;
+display: flex;
+justify-content: center;
+background-attachment: fixed ;
+background-repeat: no-repeat;
+width: 100%;
+background-size: cover;
+background-position: center;
+}
+button{
+border: none;
+}
+footer{
+background-color: black;
+}
+.foot{
+    color: white;
+}
+img{
+    display: flex;
+justify-content: end;
+width: 100px;
+}
